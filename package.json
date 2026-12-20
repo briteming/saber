@@ -2,12 +2,20 @@
   "private": true,
   "scripts": {
     "dev": "saber",
-    "build": "saber build"
+    "build": "saber build",
+    "prebuild": "node prepare-saber.cjs",
+    "predev": "node prepare-saber.cjs"
   },
   "devDependencies": {
-    "saber": "latest",
-    "saber-theme-minima": "latest",
-    "saber-plugin-feed": "latest",
-    "saber-plugin-query-posts": "latest"
+    "saber": "0.10.4",
+    "saber-plugin-feed": "0.4.3",
+    "saber-plugin-query-posts": "0.4.6",
+    "saber-theme-minima": "3.2.2"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "overrides": {
+    "vue-loader": "15.9.8"
   }
 }

@@ -1,6 +1,7 @@
 theme: minima
 
 siteConfig:
+  title: blog of brite
   url: https://example.com
   author: Author of This Site
   email: author@your-domain.com
